@@ -1,0 +1,13 @@
+[project]
+name = "ai-based-job-recommendation-system"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "apify-client>=2.2.1",
+    "openai>=2.6.1",
+    "pymupdf>=1.26.5",
+    "python-dotenv>=1.1.1",
+    "streamlit>=1.50.0",
+]
